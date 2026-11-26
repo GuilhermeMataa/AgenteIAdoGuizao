@@ -1,0 +1,22 @@
+[project]
+name = "agenteiadoguizao"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "GuizaoDEV", email = "fcoguilhermemata@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.3",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+agenteiadoguizao = "agenteiadoguizao:main"
+
+
